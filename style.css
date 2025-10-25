@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Banner */
+.banner {
+  background: url('images/banner.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* Navigation */
+nav ul {
+  display: flex;
+  justify-content: center;
+  background-color: #222;
+  list-style: none;
+}
+
+nav ul li {
+  margin: 10px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border: 1px solid white;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* Main Content */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 40px;
+}
+
+.image-section, .text-section {
+  flex: 1 1 400px;
+  margin: 10px;
+}
+
+.image-section img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Offerings Cards */
+.flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card {
+  background: white;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Peer Support & Contact Us */
+.peer-support, .contact-us {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+.peer-container, .contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* 🔹 Smaller image size for Peer and Contact */
+.peer-container img, .contact-container img {
+  width: 180px;       /* Smaller width */
+  height: auto;
+  border-radius: 10px;
+  margin: 15px;
+  object-fit: cover;
+}
+
+.peer-text, .contact-text {
+  max-width: 500px;
+  margin: 10px;
+  text-align: left;
+}
+
+.peer-text ul {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.peer-text ul li::before {
+  content: "✔️ ";
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+  }
+  nav ul {
+    flex-direction: column;
+  }
+  .peer-container, .contact-container {
+    flex-direction: column;
+  }
+  .peer-text, .contact-text {
+    text-align: center;
+  }
+  .peer-container img, .contact-container img {
+    width: 150px; /* even smaller on mobile */
+  }
+}
